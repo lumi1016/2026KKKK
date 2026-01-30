@@ -80,7 +80,7 @@
     <header class="bg-[#1E40AF] text-white p-8 rounded-b-[3.5rem] shadow-xl text-left">
         <div class="flex justify-between items-center mb-8">
             <div class="text-left">
-                <h1 class="text-3xl font-black mb-1 flex items-center gap-2 text-left">
+                <h1 class="text-3xl font-black mb-1 flex items-center gap-2">
                     <span>🇰🇷</span> 釜山 2026
                 </h1>
                 <p class="text-[10px] font-bold text-blue-100/70 tracking-[0.3em] uppercase text-left">Premium Family Guide</p>
@@ -96,76 +96,76 @@
                 <i class="fas fa-won-sign text-blue-600 mb-2 text-xl"></i>
                 <span class="text-[9px] font-black">匯率</span>
             </button>
-            <button onclick="window.toggleTool('trans')" class="glass-btn p-4 rounded-[1.5rem] flex flex-col items-center btn-press shadow-md text-blue-900 text-center text-center">
+            <button onclick="window.toggleTool('trans')" class="glass-btn p-4 rounded-[1.5rem] flex flex-col items-center btn-press shadow-md text-blue-900 text-center">
                 <i class="fas fa-language papago-color mb-2 text-xl"></i>
                 <span class="text-[9px] font-black text-center">翻譯</span>
             </button>
-            <button onclick="window.toggleTool('ledger')" class="glass-btn p-4 rounded-[1.5rem] flex flex-col items-center btn-press shadow-md text-blue-900 text-center text-center text-center">
+            <button onclick="window.toggleTool('ledger')" class="glass-btn p-4 rounded-[1.5rem] flex flex-col items-center btn-press shadow-md text-blue-900 text-center text-center">
                 <i class="fas fa-calculator text-emerald-600 mb-2 text-xl"></i>
                 <span class="text-[9px] font-black text-center">分帳</span>
             </button>
-            <button onclick="window.toggleTool('checklist')" class="glass-btn p-4 rounded-[1.5rem] flex flex-col items-center btn-press shadow-md text-blue-900 text-center text-center text-center text-center">
+            <button onclick="window.toggleTool('checklist')" class="glass-btn p-4 rounded-[1.5rem] flex flex-col items-center btn-press shadow-md text-blue-900 text-center text-center text-center">
                 <i class="fas fa-clipboard-check text-purple-500 mb-2 text-xl"></i>
-                <span class="text-[9px] font-black text-center text-center text-center">清單</span>
+                <span class="text-[9px] font-black text-center text-center">清單</span>
             </button>
         </div>
     </header>
 
     <!-- 日期導航 -->
-    <nav class="flex overflow-x-auto whitespace-nowrap px-4 py-8 no-scrollbar sticky top-0 z-40 bg-slate-50/95 backdrop-blur-md border-b border-slate-100">
+    <nav class="flex overflow-x-auto whitespace-nowrap px-4 py-8 no-scrollbar sticky top-0 z-40 bg-slate-50/95 backdrop-blur-md border-b border-slate-100 text-center">
         <div class="flex space-x-4 mx-auto px-4 text-center" id="day-nav-container"></div>
     </nav>
 
     <!-- 主行程內容區 -->
-    <main id="main-content" class="px-6 space-y-12 py-8 text-left text-left"></main>
+    <main id="main-content" class="px-6 space-y-12 py-8 text-left"></main>
 
     <!-- 工具模組彈窗 -->
     <div id="tool-modal" class="hidden fixed inset-0 z-[100] flex items-end justify-center bg-black/60 backdrop-blur-md">
         <div class="bg-white w-full max-w-md rounded-t-[3rem] shadow-2xl overflow-hidden animate-slideUp max-h-[92vh] flex flex-col relative text-left">
-            <div class="w-12 h-1.5 bg-gray-300 rounded-full mx-auto mt-5 mb-2 text-center text-center text-center"></div>
-            <button onclick="window.closeModal()" class="absolute top-8 right-8 z-50 w-12 h-12 rounded-full bg-slate-100 text-gray-500 flex items-center justify-center active:scale-90 text-center text-center text-center"><i class="fas fa-times text-xl text-center"></i></button>
-            <div id="modal-body" class="flex-1 overflow-y-auto no-scrollbar p-10 text-left text-left text-left text-left"></div>
+            <div class="w-12 h-1.5 bg-gray-300 rounded-full mx-auto mt-5 mb-2 text-center"></div>
+            <button onclick="window.closeModal()" class="absolute top-8 right-8 z-50 w-12 h-12 rounded-full bg-slate-100 text-gray-500 flex items-center justify-center active:scale-90 text-center text-center"><i class="fas fa-times text-xl text-center"></i></button>
+            <div id="modal-body" class="flex-1 overflow-y-auto no-scrollbar p-10 text-left text-left text-left"></div>
         </div>
     </div>
 
     <!-- 底部應急親子工具 -->
     <footer class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[94%] max-w-sm bg-white/95 backdrop-blur-xl rounded-[2.5rem] shadow-2xl border border-white p-6 z-50 flex justify-between items-center px-10 text-center text-center text-center text-center">
-        <button onclick="window.toggleTool('lost_card')" class="flex flex-col items-center text-center text-center text-center text-center">
-            <div class="w-12 h-12 rounded-full bg-red-50 text-red-600 flex items-center justify-center mb-1.5 shadow-sm font-black text-center text-center text-center text-center text-center">
+        <button onclick="window.toggleTool('lost_card')" class="flex flex-col items-center text-center text-center text-center">
+            <div class="w-12 h-12 rounded-full bg-red-50 text-red-600 flex items-center justify-center mb-1.5 shadow-sm font-black text-center text-center text-center">
                 <i class="fas fa-child-reaching text-xl text-center text-center"></i>
             </div>
-            <span class="text-[9px] font-black text-gray-400 mt-1 uppercase text-center text-center text-center text-center">走失救助</span>
+            <span class="text-[9px] font-black text-gray-400 mt-1 uppercase text-center text-center">走失救助</span>
         </button>
         
-        <button onclick="window.toggleTool('emergency')" class="flex flex-col items-center text-center relative -top-3 text-center text-center text-center text-center">
-            <div class="w-16 h-16 rounded-full bg-red-600 text-white flex items-center justify-center mb-1 shadow-lg font-black border-4 border-white text-center text-center text-center text-center text-center">
+        <button onclick="window.toggleTool('emergency')" class="flex flex-col items-center text-center relative -top-3 text-center text-center text-center">
+            <div class="w-16 h-16 rounded-full bg-red-600 text-white flex items-center justify-center mb-1 shadow-lg font-black border-4 border-white text-center text-center text-center text-center">
                 <i class="fas fa-phone-alt text-xl text-center text-center text-center text-center text-center"></i>
             </div>
-            <span class="text-[9px] font-black text-red-600 uppercase tracking-widest text-center text-center text-center text-center text-center">緊急電話</span>
+            <span class="text-[9px] font-black text-red-600 uppercase tracking-widest text-center text-center text-center">緊急電話</span>
         </button>
 
         <button onclick="window.toggleTool('ai_nanny')" class="flex flex-col items-center text-center text-center text-center text-center text-center">
-            <div class="w-12 h-12 rounded-full bg-blue-50 text-blue-700 flex items-center justify-center mb-1.5 shadow-sm font-black text-center text-center text-center text-center text-center">
+            <div class="w-12 h-12 rounded-full bg-blue-50 text-blue-700 flex items-center justify-center mb-1.5 shadow-sm font-black text-center text-center text-center text-center">
                 <i class="fas fa-magic text-xl text-center text-center text-center text-center text-center"></i>
             </div>
-            <span class="text-[8px] font-black text-gray-400 mt-1 uppercase text-center text-center text-center text-center text-center">✨AI育兒</span>
+            <span class="text-[8px] font-black text-gray-400 mt-1 uppercase text-center text-center text-center">✨AI育兒</span>
         </button>
     </footer>
 
     <script>
         const apiKey = ""; // Gemini API Key
 
-        // --- 全局行程資料庫 (內容完整校對，包含國旗Icon與各站細節) ---
+        // --- 全局行程資料庫 (內容完整校對，包含 Day 2 時間修正) ---
         const tourData = {
             1: {
                 label: "D1 啟程釜山", stamina: 95,
                 events: [
                     { t: "12:00", s: "高雄小港機場集合", type: "交通", n: "確認行李托運與護照。去程：釜山航空 BX796。", guide: "資深導遊帶路：BX796 雖然是短程，但建議早點領取登機證，爭取機艙前排位置，下飛機通關會快很多！", tip: "在地隱藏推薦：記得在飛機上填妥 Q-CODE 資訊，入境效率最高。" },
-                    { t: "13:00", s: "Check in、行李托運", type: "交通", n: "辦理報到手續。" },
+                    { t: "13:00", s: "Check in、行李托運", type: "交通", n: "辦理報到手續並托運行李。" },
                     { t: "15:00起飛", s: "起飛：釜山航空 BX796", type: "交通", n: "啟程前往韓國釜山金海機場。" },
                     { t: "18:25到達", s: "抵達金海機場", type: "交通", n: "辦理入境通關並領取行李。", m: "김해국제공항" },
-                    { t: "19:00", s: "機場接送至飯店", type: "交通", n: "預約專車接送直達海雲台飯店 Check-in ($5,000)。", m: "해운대 선셋호텔", guide: "資深導遊帶路：抵達後若需現金，推薦：1. MONEY BOX 海雲台店 (9:00~19:00) 位於地鐵 3 號出口步行 5 分。 2. MONEY BOX 自動換錢機 (地鐵站 2 號出口旁)。", tip: "在地隱藏推薦：自動機支援中文介面且 24 小時服務，是深夜換匯的首選。" },
-                    { t: "19:30", s: "海雲台傳統市場晚餐", type: "美食", n: "糖餅、盲鰻、尚國家辣炒年糕。", m: "해운대 전통시장", guide: "資深導遊帶路：市場內的「尚國家辣炒年糕」雖然排隊長，但味道極佳。黑糖餅建議買加了堅果的，最道地！" },
+                    { t: "19:00", s: "機場接送至飯店", type: "交通", n: "預約專車接送直達海雲台飯店 Check-in ($5,000)。", m: "해운代 선셋호텔", guide: "資深導遊帶路：抵達後若需現金，推薦兩處：1. MONEY BOX 海雲台店 (9:00~19:00) 位於地鐵 3 號出口步行 5 分。 2. MONEY BOX 自動換錢機 (地鐵站 2 號出口旁)。", tip: "在地隱藏推薦：自動機支援中文介面且 24 小時服務，是深夜換匯的首選。" },
+                    { t: "19:30", s: "海雲台傳統市場晚餐", type: "美食", n: "初嚐美食：糖餅、盲鰻、尚國家辣炒年糕。", m: "해운대 전통시장", guide: "資深導遊帶路：市場內的「尚國家辣炒年糕」雖然排隊長，但味道極佳。黑糖餅建議買加了堅果的，最道地！" },
                     { t: "飯店", s: "日落飯店 (Sunset Hotel)", type: "飯店", n: "선셋 호텔\n46 Gunam-ro, Haeundae-gu, Busan, 南韓\n(부산광역시 해운대구 구남로 46)\n+82517309900", m: "해운대 선셋호텔", guide: "資深導遊帶路：飯店位於海雲台黃金地段，下樓就是美食街，過馬路就是沙灘。房內採光良好，機能極佳。", tip: "在地隱藏推薦：飯店門口即便利商店。若半夜喊餓，飯店後巷有間 24 小時營業的『真味家烤韓排』，是在地家長的首選。" }
                 ]
             },
@@ -173,16 +173,16 @@
                 label: "D2 海景漫步", stamina: 70,
                 events: [
                     { t: "08:30", s: "集合出發 (早餐自理)", type: "交通", n: "計程車 (₩4,800) 或海灘步行 20 分往尾浦站。" },
-                    { t: "09:05", s: "自然島海鹽麵包", type: "美食", n: "9 點準時出爐，搶購目前釜山最夯名店。", m: "자연도소금빵 해運대", guide: "資深導遊帶路：麵包口感酥脆鹹香，小朋友一定會喜歡！一人排隊即可，其餘人可在沙灘拍照。" },
+                    { t: "09:05", s: "自然島海鹽麵包", type: "美食", n: "9 點準時出爐，搶購目前釜山最夯名店。", m: "자연도소금빵 해운대", guide: "資深導遊帶路：麵包口感酥脆鹹香，小朋友一定會喜歡！一人排隊即可，其餘人可在沙灘拍照。" },
                     { t: "10:00", s: "膠囊列車 (尾浦發車)", type: "景點", n: "⁃ 預約 10:00-10:30 (4人3台)\n⁃ 預約 10:30-11:00 (2人1台)\n海雲台藍線公園 尾浦站", m: "해운대블루라인파크 미포정거장", guide: "資深導遊帶路：记得選『面海側』的位置。分組預約請準時報到。" },
                     { t: "11:00", s: "平交道/天空步道", type: "景點", n: "拍照打卡聖地。", m: "청사포 다릿돌전망대" },
-                    { t: "12:00", s: "午餐時間 (三選一)", type: "美食", n: "• 清沙浦：道熙家 或 秀敏家 (烤蛤蠣)\n• 海雲台：31公分海鮮麵", m: "청사포 수민이네", guide: "資深導遊帶路：道熙家與秀敏家海鮮極鮮；31公分海鮮麵則以大碗澎湃著稱。", tip: "在地隱藏推薦：31公分海鮮麵週一公休。" },
+                    { t: "12:00", s: "午餐時間 (三選一)", type: "美食", n: "• 清沙浦：道熙家 或 秀敏家 (烤蛤蠣)\n• 海雲台：31公分海鮮麵", m: "청사포 수민이네", guide: "資深導遊帶路：道熙家與秀敏家海鮮極鮮；31公分海鮮麵則以大碗澎湃著稱。", tip: "在地隱藏推薦：31公分海鮮麵週一公休，8歲以下小孩可分食。" },
                     { t: "14:00", s: "海理團路散策", type: "景點", n: "巷弄甜點、文青小店與伴手禮採買。", m: "해리단길", tip: "在地隱藏推薦：這裡有許多文青咖啡廳，適合 6 位小朋友歇息。" },
                     { t: "17:00", s: "Busan X the Sky", type: "景點", n: "釜山第一高樓賞景 (PASS)。日落約 17:25。", m: "부산엑스더스카이" },
-                    { t: "18:00", s: "搭車往遊艇中心", type: "交通", n: "地址輸入「Suyeong Bay yachting center」。", m: "수영만 요트경기장" },
-                    { t: "19:00", s: "The Yacht 遊艇體驗 (PASS)", type: "體驗", n: "預約 18:30 報到。煙火夜宴。晚間加₩5,000/人。", m: "부산 요트투어", guide: "資深導遊帶路：海上晚風強，6 位小朋友請務必穿上防風外套。" },
-                    { t: "19:15", s: "晚餐：海雲台名店", type: "美食", n: "推薦：味贊王鹽烤肉 或 伍班長烤肉。", m: "맛찬들왕소금구이 해운대점", tip: "在地隱藏推薦：味贊王有專人代烤服務，非常適合家族客。" },
-                    { t: "飯店", s: "日落飯店 (Sunset Hotel)", type: "飯店", n: "선셋 호텔\n46 Gunam-ro, Haeundae-gu, Busan, 南韓\n(부산광역시 해운대구 구남로 46)\n+82517309900", m: "해운대 선셋호텔", guide: "資深導遊帶路：今晚可以散步去沙灘看夜景，飯店旁邊有冰淇淋店，孩子們會很開心。" }
+                    { t: "17:40", s: "搭車往遊艇中心", type: "交通", n: "地址輸入「Suyeong Bay yachting center」。車資約 ₩6,700。", m: "수영만 요트경기장", guide: "資深導遊帶路：提前出發避開下班車潮，確保能準時報到。" },
+                    { t: "18:30", s: "The Yacht 遊艇體驗 (PASS)", type: "體驗", n: "正式預約時段。煙火夜宴。晚間加₩5,000/人。", m: "부산 요트투어", guide: "資深導遊帶路：海上晚風強，6 位小朋友請務必穿上防風外套，提早半小時報到。" },
+                    { t: "20:00", s: "晚餐：海雲台名店", type: "美食", n: "推薦：味贊王鹽烤肉 或 伍班長烤肉。", m: "맛찬들왕소금구이 해운대점", tip: "在地隱藏推薦：味贊王有專人代烤服務，非常適合家族客。" },
+                    { t: "飯店", s: "日落飯店 (Sunset Hotel)", type: "飯店", n: "선셋 호텔\n46 Gunam-ro, Haeundae-gu, Busan, 南韓\n(부산광역시 해운대구 구남로 46)\n+82517309900", m: "해운대 선셋호텔", guide: "資深導遊帶路：今晚可以全家散步去沙灘看夜景，飯店旁邊有冰淇淋店，孩子們會很開心。" }
                 ]
             },
             3: {
@@ -192,7 +192,7 @@
                     { t: "09:30", s: "海岸列車 (尾浦→松亭)", type: "交通", n: "需提前 20 分鐘換票。後續車資約 ₩5,700。", m: "송정역" },
                     { t: "10:20", s: "Skyline Luge 滑車", type: "體驗", n: "釜山 PASS 使用。極速滑坡感。", m: "스카이라인 루지 부산", tip: "在地隱藏推薦：小朋友需身高達標，有成人陪同最安全。" },
                     { t: "12:30", s: "午餐：鄉村飯桌家", type: "美食", n: "超過 20 道配菜震撼定食，步行 8 分可達。", m: "풍원장 시골밥상집", guide: "資深導遊帶路：這間是機張最有名的定食，每道小菜都可以免費續加！" },
-                    { t: "14:00", s: "樂天冒險世界 (PASS)", type: "景點", n: "釜山最大樂園，嘉年華遊行、校服體驗。", m: "롯데월드 어드벤처 부산", guide: "資深導遊帶路：Giant Digger 是招牌設施。14:00 有花車巡遊嘉年華。" },
+                    { t: "14:00", s: "樂天冒險世界 (PASS)", type: "景點", n: "釜山最大樂園，滿足全年齡需求。含嘉年華遊行、校服體驗。", m: "롯데월드 어드벤처 부산", guide: "資深導遊帶路：Giant Digger 是招牌設施。14:00 有花車巡遊嘉年華。" },
                     { t: "18:00", s: "Club D Oasis 汗蒸幕", type: "體驗", n: "⁃ 18:00 入場 (限4小時)\n⁃ 5、6樓，營業至 21:30\n⁃ 戶外 Spa 需自備泳衣", m: "클럽디 오아시스", tip: "在地隱藏推薦：邊泡腳邊看廣安大橋夜景是最高享受。持 PASS 可免費入場 4 小時。" },
                     { t: "飯店", s: "日落飯店 (Sunset Hotel)", type: "飯店", n: "선셋 호텔\n46 Gunam-ro, Haeundae-gu, Busan, 南韓\n(부산광역시 해운대구 구남로 46)\n+82517309900", m: "해운대 선셋호텔", guide: "資深導遊帶路：在海雲台的最後一晚，飯店樓下有 Olive Young 方便最後補貨。" }
                 ]
@@ -241,7 +241,7 @@
             }
         };
 
-        const checkListData = ["護照/簽證", "網卡/eSIM", "韓元現金", "WOWPASS", "轉接頭 (4.8mm)", "退稅單整理", "小孩藥品"];
+        const checkListData = ["護照/簽證", "網卡/eSIM", "韓元現金", "WOWPASS", "轉接頭 (4.8mm)", "退稅單整理", "小朋友藥品"];
         let currentDayIdx = 1;
 
         async function callGemini(prompt, systemInstruction) {
@@ -346,7 +346,7 @@
             } else if (type === 'ledger') {
                 body.innerHTML = `<iframe src="https://app.lightsplit.com/login" class="w-full h-full border-none rounded-[2.5rem] text-left text-left text-left text-left" style="min-height: 700px;"></iframe>`;
             } else if (type === 'checklist') {
-                body.innerHTML = `<h3 class="text-3xl font-black mb-10 text-slate-800 text-left text-left text-left text-left">提醒清單</h3><div class="space-y-5 text-left text-left text-left text-left">${checkListData.map(t => `<label class="flex items-center gap-6 bg-slate-50 p-8 rounded-[2.5rem] border border-slate-100 font-bold text-slate-800 active:bg-slate-100 text-left text-left text-left text-left text-left"><input type="checkbox" class="w-8 h-8 rounded-xl border-gray-300 text-blue-600 text-left text-left text-left text-left"><span class="text-xl font-black text-left text-left text-left text-left text-left text-left text-left">${t}</span></label>`).join('')}</div>`;
+                body.innerHTML = `<h3 class="text-3xl font-black mb-10 text-slate-800 text-left text-left text-left text-left">提醒清單</h3><div class="space-y-5 text-left text-left text-left text-left">${checkListData.map(t => `<label class="flex items-center gap-6 bg-slate-50 p-8 rounded-[2.5rem] border border-slate-100 font-bold text-slate-800 active:bg-slate-100 text-left text-left text-left text-left text-left"><input type="checkbox" class="w-8 h-8 rounded-xl border-gray-300 text-blue-600 text-left text-left text-left text-left"><span class="text-xl font-black text-left text-left text-left text-left text-left">${t}</span></label>`).join('')}</div>`;
             } else if (type === 'lost_card') {
                 body.innerHTML = `<h3 class="text-3xl font-black mb-10 text-red-600 text-left text-left text-left text-left">🆘 走失救助</h3>
                     <div class="bg-red-50 p-10 rounded-[4rem] border-2 border-red-100 mb-10 text-center text-center text-center text-center text-center">
@@ -365,17 +365,17 @@
                             <a href="tel:112" class="w-16 h-16 bg-blue-600 text-white rounded-full flex items-center justify-center shadow-lg text-center text-center text-center text-center text-center text-center text-center text-center text-center text-center"><i class="fas fa-phone-alt text-2xl text-center text-center text-center text-center text-center text-center text-center text-center text-center text-center"></i></a>
                         </div>
                         <div class="bg-white p-8 rounded-[2.5rem] border border-slate-100 shadow-md flex justify-between items-center text-left text-left text-left text-left text-left">
-                            <div class="text-left text-left text-left text-left text-left text-left text-left text-left text-left"><p class="text-xs font-black text-slate-400 uppercase text-left text-left text-left text-left text-left text-left text-left">急救 / 火警</p><p class="text-3xl font-black text-slate-800 text-left text-left text-left text-left text-left text-left text-left">119</p></div>
+                            <div class="text-left text-left text-left text-left text-left text-left"><p class="text-sm font-black text-slate-400 uppercase text-left text-left text-left text-left text-left">急救 / 火警</p><p class="text-3xl font-black text-slate-800 text-left text-left text-left text-left text-left text-left">119</p></div>
                             <a href="tel:119" class="w-16 h-16 bg-red-600 text-white rounded-full flex items-center justify-center shadow-lg text-center text-center text-center text-center text-center text-center text-center text-center text-center text-center"><i class="fas fa-phone-alt text-2xl text-center text-center text-center text-center text-center text-center text-center text-center text-center text-center"></i></a>
                         </div>
                         <div class="bg-white p-8 rounded-[2.5rem] border border-slate-100 shadow-md flex justify-between items-center text-left text-left text-left text-left text-left">
-                            <div class="text-left text-left text-left text-left text-left text-left text-left text-left text-left text-left"><p class="text-xs font-black text-slate-400 uppercase text-left text-left text-left text-left text-left text-left text-left text-left text-left">觀光諮詢 (中文)</p><p class="text-3xl font-black text-slate-800 text-left text-left text-left text-left text-left text-left text-left text-left text-left">1330</p></div>
+                            <div class="text-left text-left text-left text-left text-left text-left"><p class="text-sm font-black text-slate-400 uppercase text-left text-left text-left text-left text-left">觀光諮詢 (中文)</p><p class="text-3xl font-black text-slate-800 text-left text-left text-left text-left text-left 1330</p></div>
                             <a href="tel:1330" class="w-16 h-16 bg-green-600 text-white rounded-full flex items-center justify-center shadow-lg text-center text-center text-center text-center text-center text-center text-center text-center text-center text-center text-center"><i class="fas fa-phone-alt text-2xl text-center text-center text-center text-center text-center text-center text-center text-center text-center text-center text-center"></i></a>
                         </div>
                     </div>`;
             } else if (type === 'ai_nanny') {
                 body.innerHTML = `<h3 class="text-3xl font-black mb-10 text-blue-600 text-left text-left text-left text-left text-left">✨ AI 育兒助手</h3>
-                    <button onclick="window.askNanny()" class="w-full bg-blue-600 text-white py-8 rounded-[3rem] font-black text-xl shadow-2xl mb-10 active:scale-95 text-center text-center text-center text-center text-center text-center">✨ 獲取即時育兒建議</button>
+                    <button onclick="window.askNanny()" class="w-full bg-blue-600 text-white py-8 rounded-[3rem] font-black text-xl shadow-2xl mb-10 active:scale-95 text-center text-center text-center text-center text-center">✨ 獲取即時育兒建議</button>
                     <div id="ai-nanny-res" class="text-left font-bold text-slate-700 leading-relaxed text-left text-left text-left text-left text-left"></div>`;
             }
         };
